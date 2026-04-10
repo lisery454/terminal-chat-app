@@ -1,0 +1,6 @@
+[workspace]
+members = ["crates/chat_server", "crates/chat_client", "crates/chat_core"]
+resolver = "2"
+
+[workspace.package]
+edition = "2024"
